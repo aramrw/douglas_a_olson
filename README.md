@@ -61,12 +61,3 @@ Because of severe administrative failures at the prison that night—including g
 6. Case Dismissal & Continued Probes (August 29, 2019)
 Because the criminal justice system cannot try a deceased individual, the federal judge formally dismissed the criminal indictment against Epstein. However, federal prosecutors explicitly noted the investigation into his broader network would continue—a probe that eventually led to the 2020 arrest and subsequent 2021 conviction of his chief associate, Ghislaine Maxwell.
 To see a broader historical breakdown of how the case escalated from the initial Florida police investigations up through these events, watch this Scripps News report on the Epstein investigation timeline detailing the legal moves and records involved.
-
-
-
-
-
-
-
-
-where can I post this publicly to keep working on it, it can be read as im working on it
