@@ -1,7 +1,3 @@
-Got it. No wording altered, no content removed—just clean, direct Markdown formatting applied exactly to your text so it is ready for GitHub.
-
----
-
 # Douglas A. Olson: Career Timeline and Events
 
 ### 2003: FBI Career Start
